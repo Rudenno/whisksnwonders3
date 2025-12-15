@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Primary Colors */
+  --color-primary: #8B4513; /* warm chocolate brown */
+  --color-primary-50: #F7F3F0;
+  --color-primary-100: #EDE4DC;
+  --color-primary-200: #D9C4B0;
+  --color-primary-300: #C5A484;
+  --color-primary-400: #B18458;
+  --color-primary-500: #8B4513; /* primary */
+  --color-primary-600: #7A3D11;
+  --color-primary-700: #69350F;
+  --color-primary-800: #582D0D;
+  --color-primary-900: #47250B;
+
+  /* Secondary Colors */
+  --color-secondary: #F4E4BC; /* creamy vanilla */
+  --color-secondary-50: #FEFCF8;
+  --color-secondary-100: #F4E4BC; /* secondary */
+  --color-secondary-200: #F0DBA8;
+  --color-secondary-300: #ECD294;
+  --color-secondary-400: #E8C980;
+  --color-secondary-500: #E4C06C;
+  --color-secondary-600: #D4B058;
+  --color-secondary-700: #C4A044;
+  --color-secondary-800: #B49030;
+  --color-secondary-900: #A4801C;
+
+  /* Accent Colors */
+  --color-accent: #FF6B35; /* vibrant persimmon */
+  --color-accent-50: #FFF4F1;
+  --color-accent-100: #FFE4DC;
+  --color-accent-200: #FFC4B0;
+  --color-accent-300: #FFA484;
+  --color-accent-400: #FF8558;
+  --color-accent-500: #FF6B35; /* accent */
+  --color-accent-600: #E55A2B;
+  --color-accent-700: #CC4921;
+  --color-accent-800: #B23817;
+  --color-accent-900: #99270D;
+
+  /* Background Colors */
+  --color-background: #FEFEFE; /* pure canvas */
+  --color-surface: #F8F6F3; /* subtle warmth */
+
+  /* Text Colors */
+  --color-text-primary: #2C1810; /* rich espresso */
+  --color-text-secondary: #6B5B4F; /* muted cocoa */
+
+  /* Status Colors */
+  --color-success: #4A7C59; /* fresh herb green */
+  --color-success-50: #F2F7F4;
+  --color-success-100: #E5F0E8;
+  --color-success-200: #C7E0CE;
+  --color-success-300: #A9D0B4;
+  --color-success-400: #8BC09A;
+  --color-success-500: #4A7C59; /* success */
+  --color-success-600: #3F6A4C;
+  --color-success-700: #34583F;
+  --color-success-800: #294632;
+  --color-success-900: #1E3425;
+
+  --color-warning: #D4A574; /* golden caramel */
+  --color-warning-50: #FBF8F4;
+  --color-warning-100: #F7F1E9;
+  --color-warning-200: #EFE3D3;
+  --color-warning-300: #E7D5BD;
+  --color-warning-400: #DFC7A7;
+  --color-warning-500: #D4A574; /* warning */
+  --color-warning-600: #C19660;
+  --color-warning-700: #AE874C;
+  --color-warning-800: #9B7838;
+  --color-warning-900: #886924;
+
+  --color-error: #B85450; /* muted berry red */
+  --color-error-50: #F9F3F3;
+  --color-error-100: #F3E7E7;
+  --color-error-200: #E7CFCF;
+  --color-error-300: #DBB7B7;
+  --color-error-400: #CF9F9F;
+  --color-error-500: #B85450; /* error */
+  --color-error-600: #A44A46;
+  --color-error-700: #90403C;
+  --color-error-800: #7C3632;
+  --color-error-900: #682C28;
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    color: var(--color-text-primary);
+    background-color: var(--color-background);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    color: var(--color-text-primary);
+  }
+
+  .font-accent {
+    font-family: 'Dancing Script', cursive;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-accent text-white px-6 py-3 rounded-lg font-inter font-semibold transition-all duration-300 ease-out hover:bg-accent-600 focus:outline-none focus:ring-2 focus:ring-accent-300;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary text-primary px-6 py-3 rounded-lg font-inter font-semibold transition-all duration-300 ease-out hover:bg-secondary-200 focus:outline-none focus:ring-2 focus:ring-secondary-300;
+  }
+
+  .card {
+    @apply bg-surface rounded-lg shadow-sm p-6 transition-all duration-300 ease-out;
+  }
+
+  .card-elevated {
+    @apply bg-white rounded-lg shadow-md p-6 transition-all duration-300 ease-out hover:shadow-lg;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 border border-secondary-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-300 focus:border-primary-500 transition-all duration-200 ease-out;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent;
+  }
+}
+
+@layer utilities {
+  .shadow-warm {
+    box-shadow: 0 4px 6px -1px rgba(139, 69, 19, 0.1), 0 2px 4px -1px rgba(139, 69, 19, 0.06);
+  }
+
+  .shadow-warm-lg {
+    box-shadow: 0 10px 15px -3px rgba(139, 69, 19, 0.1), 0 4px 6px -2px rgba(139, 69, 19, 0.05);
+  }
+
+  .border-warm {
+    border-color: rgba(107, 91, 79, 0.2);
+  }
+
+  .transition-smooth {
+    transition: all 300ms ease-out;
+  }
+
+  .transition-quick {
+    transition: all 200ms ease-out;
+  }
+}
