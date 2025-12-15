@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration - Whisk & Wonders</title>
+    <meta name="description" content="Register for the world's most prestigious pastry convention. Choose your package and secure your spot at Whisk & Wonders." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fwhiskwon1028back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="font-inter bg-background text-text-primary">
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-warm shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <svg class="h-10 w-10 text-primary mr-3" viewBox="0 0 40 40" fill="currentColor">
+                        <path d="M20 2C15.5 2 12 5.5 12 10c0 2.5 1 4.8 2.6 6.5L20 38l5.4-21.5C27 14.8 28 12.5 28 10c0-4.5-3.5-8-8-8zm0 11c-1.7 0-3-1.3-3-3s1.3-3 3-3 3 1.3 3 3-1.3 3-3 3z"/>
+                        <circle cx="20" cy="10" r="2" fill="white"/>
+                    </svg>
+                    <div>
+                        <h1 class="font-playfair text-xl font-bold text-primary">Whisk & Wonders</h1>
+                        <p class="text-xs text-text-secondary font-dancing">Pastry Convention</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="homepage.html" class="text-text-secondary hover:text-primary transition-colors">Home</a>
+                    <a href="event_details.html" class="text-text-secondary hover:text-primary transition-colors">Event Details</a>
+                    <a href="gallery.html" class="text-text-secondary hover:text-primary transition-colors">Gallery & Testimonials</a>
+                    <a href="registration.html" class="text-primary font-semibold border-b-2 border-accent">Register Now</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden p-2" id="mobile-menu-btn">
+                    <svg class="h-6 w-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div class="md:hidden hidden" id="mobile-menu">
+                <div class="px-2 pt-2 pb-3 space-y-1 bg-white border-t border-warm">
+                    <a href="homepage.html" class="block px-3 py-2 text-text-secondary hover:text-primary">Home</a>
+                    <a href="event_details.html" class="block px-3 py-2 text-text-secondary hover:text-primary">Event Details</a>
+                    <a href="gallery.html" class="block px-3 py-2 text-text-secondary hover:text-primary">Gallery & Testimonials</a>
+                    <a href="registration.html" class="block px-3 py-2 text-primary font-semibold">Register Now</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative py-16 bg-gradient-to-r from-primary to-primary-700 text-white overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Registration background" class="w-full h-full object-cover" loading="lazy" onerror="this.src='https://images.pexels.com/photos/1126728/pexels-photo-1126728.jpeg?auto=compress&cs=tinysrgb&w=2000'; this.onerror=null;" />
+        </div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="font-playfair text-4xl md:text-6xl font-bold mb-4">Secure Your Spot</h1>
+            <p class="text-xl md:text-2xl text-secondary-100 mb-8 max-w-3xl mx-auto">
+                Join the world's most prestigious pastry convention. Limited seats available.
+            </p>
+            <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-4 inline-block">
+                <p class="text-accent font-semibold text-lg">🎉 Early Bird Special: Save 30% - Ends December 31st</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Progress Indicator -->
+            <div class="mb-12">
+                <div class="flex items-center justify-center space-x-4 mb-8">
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 bg-accent text-white rounded-full flex items-center justify-center font-semibold" id="step-1-indicator">1</div>
+                        <span class="ml-2 text-sm font-medium text-primary" id="step-1-label">Package Selection</span>
+                    </div>
+                    <div class="w-16 h-1 bg-secondary-300" id="progress-1"></div>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 bg-secondary-300 text-text-secondary rounded-full flex items-center justify-center font-semibold" id="step-2-indicator">2</div>
+                        <span class="ml-2 text-sm font-medium text-text-secondary" id="step-2-label">Personal Details</span>
+                    </div>
+                    <div class="w-16 h-1 bg-secondary-300" id="progress-2"></div>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 bg-secondary-300 text-text-secondary rounded-full flex items-center justify-center font-semibold" id="step-3-indicator">3</div>
+                        <span class="ml-2 text-sm font-medium text-text-secondary" id="step-3-label">Payment</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 1: Package Selection -->
+            <div id="step-1" class="registration-step">
+                <div class="text-center mb-12">
+                    <h2 class="font-playfair text-3xl md:text-4xl font-bold text-primary mb-4">Choose Your Experience</h2>
+                    <p class="text-xl text-text-secondary">Select the perfect package for your pastry journey</p>
+                </div>
+
+                <!-- Package Comparison -->
+                <div class="grid md:grid-cols-3 gap-8 mb-12">
+                    <!-- Standard Package -->
+                    <div class="card-elevated relative group cursor-pointer transition-all duration-300 hover:shadow-warm-xl" data-package="standard">
+                        <div class="text-center mb-6">
+                            <h3 class="font-playfair text-2xl font-bold text-primary mb-2">Standard</h3>
+                            <p class="text-text-secondary mb-4">Perfect for enthusiasts and home bakers</p>
+                            <div class="text-center">
+                                <span class="text-3xl font-bold text-primary">$299</span>
+                                <span class="text-lg text-text-secondary line-through ml-2">$399</span>
+                                <p class="text-sm text-accent font-semibold">Save $100</p>
+                            </div>
+                        </div>
+                        
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center">
+                                <svg class="w-5 h-5 text-success mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-sm">3-Day Convention Access</span>
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-5 h-5 text-success mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-sm">15 Workshop Sessions</span>
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-5 h-5 text-success mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-sm">Welcome Kit & Materials</span>
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-5 h-5 text-success mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-sm">Networking Events</span>
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-5 h-5 text-success mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-sm">Digital Recipe Collection</span>
+                            </li>
+                        </ul>
+                        
+                        <button class="w-full btn-secondary package-select-btn">Select Standard</button>
+                        <div class="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity">
+                            <div class="w-6 h-6 border-2 border-secondary-400 rounded-full package-radio"></div>
+                        </div>
+                    </div>
+
+                    <!-- Premium Package -->
+                    <div class="card-elevated relative group cursor-pointer transition-all duration-300 hover:shadow-warm-xl border-2 border-accent" data-package="premium">
+                        <div class="absolute -top-3 left-1/2 transform -translate-x-1/2">
+                            <span class="bg-accent text-white px-4 py-1 rounded-full text-sm font-semibold">Most Popular</span>
+                        </div>
+                        
+                        <div class="text-center mb-6">
+                            <h3 class="font-playfair text-2xl font-bold text-primary mb-2">Premium</h3>
+                            <p class="text-text-secondary mb-4">Ideal for professional chefs and serious bakers</p>
+                            <div class="text-center">
+                                <span class="text-3xl font-bold text-primary">$499</span>
+                                <span class="text-lg text-text-secondary line-through ml-2">$699</span>
+                                <p class="text-sm text-accent font-semibold">Save $200</p>
+                            </div>
+                        </div>
+                        
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center">
+                                <svg class="w-5 h-5 text-success mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-sm font-semibold">Everything in Standard +</span>
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-5 h-5 text-success mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-sm">25 Workshop Sessions</span>
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-5 h-5 text-success mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-sm">5 Masterclass Sessions</span>
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-5 h-5 text-success mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-sm">Premium Welcome Kit</span>
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-5 h-5 text-success mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-sm">VIP Networking Dinner</span>
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-5 h-5 text-success mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-sm">Certificate of Completion</span>
+                            </li>
+                        </ul>
+                        
+                        <button class="w-full btn-primary package-select-btn">Select Premium</button>
+                        <div class="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity">
+                            <div class="w-6 h-6 border-2 border-accent rounded-full package-radio"></div>
+                        </div>
+                    </div>
+
+                    <!-- VIP Package -->
+                    <div class="card-elevated relative group cursor-pointer transition-all duration-300 hover:shadow-warm-xl" data-package="vip">
+                        <div class="text-center mb-6">
+                            <h3 class="font-playfair text-2xl font-bold text-primary mb-2">VIP</h3>
+                            <p class="text-text-secondary mb-4">Ultimate experience for industry professionals</p>
+                            <div class="text-center">
+                                <span class="text-3xl font-bold text-primary">$799</span>
+                                <span class="text-lg text-text-secondary line-through ml-2">$1,099</span>
+                                <p class="text-sm text-accent font-semibold">Save $300</p>
+                            </div>
+                        </div>
+                        
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center">
+                                <svg class="w-5 h-5 text-success mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-sm font-semibold">Everything in Premium +</span>
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-5 h-5 text-success mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-sm">Unlimited Workshop Access</span>
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-5 h-5 text-success mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-sm">Private Chef Consultations</span>
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-5 h-5 text-success mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-sm">Exclusive VIP Lounge Access</span>
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-5 h-5 text-success mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-sm">Professional Photography Session</span>
+                            </li>
+                            <li class="flex items-center">
+                                <svg class="w-5 h-5 text-success mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-sm">1-Year Online Membership</span>
+                            </li>
+                        </ul>
+                        
+                        <button class="w-full btn-secondary package-select-btn">Select VIP</button>
+                        <div class="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity">
+                            <div class="w-6 h-6 border-2 border-secondary-400 rounded-full package-radio"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Group Registration Option -->
+                <div class="bg-white rounded-xl p-6 mb-8 border border-secondary-300">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="font-playfair text-xl font-bold text-primary">Group Registration</h3>
+                        <label class="flex items-center cursor-pointer">
+                            <input type="checkbox" id="group-registration" class="sr-only" />
+                            <div class="relative">
+                                <div class="w-10 h-6 bg-secondary-300 rounded-full shadow-inner"></div>
+                                <div class="absolute w-4 h-4 bg-white rounded-full shadow left-1 top-1 transition-transform duration-300 ease-in-out"></div>
+                            </div>
+                        </label>
+                    </div>
+                    <p class="text-text-secondary mb-4">Register 5 or more attendees and save an additional 15% on each registration.</p>
+                    <div class="grid md:grid-cols-3 gap-4 text-center">
+                        <div class="bg-surface p-4 rounded-lg">
+                            <div class="text-2xl font-bold text-success">15%</div>
+                            <div class="text-sm text-text-secondary">Additional Discount</div>
+                        </div>
+                        <div class="bg-surface p-4 rounded-lg">
+                            <div class="text-2xl font-bold text-success">5+</div>
+                            <div class="text-sm text-text-secondary">Minimum Attendees</div>
+                        </div>
+                        <div class="bg-surface p-4 rounded-lg">
+                            <div class="text-2xl font-bold text-success">$127</div>
+                            <div class="text-sm text-text-secondary">Per Person (Standard)</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <button id="continue-to-details" class="btn-primary px-8 py-4 text-lg disabled:opacity-50 disabled:cursor-not-allowed" disabled>
+                        Continue to Personal Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- Step 2: Personal Details -->
+            <div id="step-2" class="registration-step hidden">
+                <div class="text-center mb-12">
+                    <h2 class="font-playfair text-3xl md:text-4xl font-bold text-primary mb-4">Personal Information</h2>
+                    <p class="text-xl text-text-secondary">Tell us about yourself to personalize your experience</p>
+                </div>
+
+                <div class="max-w-4xl mx-auto">
+                    <form id="personal-details-form" class="space-y-8">
+                        <!-- Personal Information -->
+                        <div class="bg-white rounded-xl p-8 shadow-warm">
+                            <h3 class="font-playfair text-xl font-bold text-primary mb-6">Contact Information</h3>
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="first-name" class="block text-sm font-medium text-text-primary mb-2">First Name *</label>
+                                    <input type="text" id="first-name" name="firstName" class="input-field" placeholder="John" required />
+                                    <div class="error-message text-error text-sm mt-1 hidden"></div>
+                                </div>
+                                <div>
+                                    <label for="last-name" class="block text-sm font-medium text-text-primary mb-2">Last Name *</label>
+                                    <input type="text" id="last-name" name="lastName" class="input-field" placeholder="Doe" required />
+                                    <div class="error-message text-error text-sm mt-1 hidden"></div>
+                                </div>
+                                <div>
+                                    <label for="email" class="block text-sm font-medium text-text-primary mb-2">Email Address *</label>
+                                    <input type="email" id="email" name="email" class="input-field" placeholder="john.doe@email.com" required />
+                                    <div class="error-message text-error text-sm mt-1 hidden"></div>
+                                </div>
+                                <div>
+                                    <label for="phone" class="block text-sm font-medium text-text-primary mb-2">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone" class="input-field" placeholder="+1 (555) 123-4567" />
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Professional Information -->
+                        <div class="bg-white rounded-xl p-8 shadow-warm">
+                            <h3 class="font-playfair text-xl font-bold text-primary mb-6">Professional Background</h3>
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="profession" class="block text-sm font-medium text-text-primary mb-2">Profession *</label>
+                                    <select id="profession" name="profession" class="input-field" required>
+                                        <option value>Select your profession</option>
+                                        <option value="professional-chef">Professional Pastry Chef</option>
+                                        <option value="culinary-student">Culinary Student</option>
+                                        <option value="home-baker">Home Baker/Enthusiast</option>
+                                        <option value="restaurant-owner">Restaurant Owner</option>
+                                        <option value="food-blogger">Food Blogger/Influencer</option>
+                                        <option value="vendor">Industry Vendor/Supplier</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                    <div class="error-message text-error text-sm mt-1 hidden"></div>
+                                </div>
+                                <div>
+                                    <label for="experience" class="block text-sm font-medium text-text-primary mb-2">Years of Experience</label>
+                                    <select id="experience" name="experience" class="input-field">
+                                        <option value>Select experience level</option>
+                                        <option value="beginner">Beginner (0-2 years)</option>
+                                        <option value="intermediate">Intermediate (3-5 years)</option>
+                                        <option value="advanced">Advanced (6-10 years)</option>
+                                        <option value="expert">Expert (10+ years)</option>
+                                    </select>
+                                </div>
+                                <div class="md:col-span-2">
+                                    <label for="company" class="block text-sm font-medium text-text-primary mb-2">Company/Organization</label>
+                                    <input type="text" id="company" name="company" class="input-field" placeholder="Your workplace or organization" />
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Dietary Preferences -->
+                        <div class="bg-white rounded-xl p-8 shadow-warm">
+                            <h3 class="font-playfair text-xl font-bold text-primary mb-6">Dietary Preferences & Allergies</h3>
+                            <div class="space-y-4">
+                                <div>
+                                    <label class="block text-sm font-medium text-text-primary mb-3">Dietary Restrictions (Select all that apply)</label>
+                                    <div class="grid md:grid-cols-3 gap-3">
+                                        <label class="flex items-center">
+                                            <input type="checkbox" name="dietary[]" value="vegetarian" class="mr-2" />
+                                            <span class="text-sm">Vegetarian</span>
+                                        </label>
+                                        <label class="flex items-center">
+                                            <input type="checkbox" name="dietary[]" value="vegan" class="mr-2" />
+                                            <span class="text-sm">Vegan</span>
+                                        </label>
+                                        <label class="flex items-center">
+                                            <input type="checkbox" name="dietary[]" value="gluten-free" class="mr-2" />
+                                            <span class="text-sm">Gluten-Free</span>
+                                        </label>
+                                        <label class="flex items-center">
+                                            <input type="checkbox" name="dietary[]" value="dairy-free" class="mr-2" />
+                                            <span class="text-sm">Dairy-Free</span>
+                                        </label>
+                                        <label class="flex items-center">
+                                            <input type="checkbox" name="dietary[]" value="nut-free" class="mr-2" />
+                                            <span class="text-sm">Nut-Free</span>
+                                        </label>
+                                        <label class="flex items-center">
+                                            <input type="checkbox" name="dietary[]" value="kosher" class="mr-2" />
+                                            <span class="text-sm">Kosher</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div>
+                                    <label for="allergies" class="block text-sm font-medium text-text-primary mb-2">Additional Allergies or Special Requirements</label>
+                                    <textarea id="allergies" name="allergies" rows="3" class="input-field" placeholder="Please describe any additional allergies or special dietary requirements..."></textarea>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Marketing Preferences -->
+                        <div class="bg-white rounded-xl p-8 shadow-warm">
+                            <h3 class="font-playfair text-xl font-bold text-primary mb-6">Stay Connected</h3>
+                            <div class="space-y-4">
+                                <label class="flex items-start">
+                                    <input type="checkbox" name="newsletter" value="yes" class="mr-3 mt-1" checked />
+                                    <div>
+                                        <span class="text-sm font-medium text-text-primary">Subscribe to our newsletter</span>
+                                        <p class="text-xs text-text-secondary">Receive updates about future events, exclusive recipes, and pastry tips.</p>
+                                    </div>
+                                </label>
+                                <label class="flex items-start">
+                                    <input type="checkbox" name="sms" value="yes" class="mr-3 mt-1" />
+                                    <div>
+                                        <span class="text-sm font-medium text-text-primary">SMS notifications</span>
+                                        <p class="text-xs text-text-secondary">Get event reminders and last-minute updates via text message.</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                    </form>
+
+                    <div class="flex justify-between mt-8">
+                        <button id="back-to-packages" class="btn-secondary px-6 py-3">
+                            ← Back to Packages
+                        </button>
+                        <button id="continue-to-payment" class="btn-primary px-8 py-4 text-lg">
+                            Continue to Payment
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 3: Payment -->
+            <div id="step-3" class="registration-step hidden">
+                <div class="text-center mb-12">
+                    <h2 class="font-playfair text-3xl md:text-4xl font-bold text-primary mb-4">Secure Payment</h2>
+                    <p class="text-xl text-text-secondary">Complete your registration with our secure payment system</p>
+                </div>
+
+                <div class="max-w-4xl mx-auto">
+                    <div class="grid lg:grid-cols-2 gap-8">
+                        <!-- Order Summary -->
+                        <div class="bg-white rounded-xl p-8 shadow-warm h-fit">
+                            <h3 class="font-playfair text-xl font-bold text-primary mb-6">Order Summary</h3>
+                            
+                            <div class="space-y-4 mb-6">
+                                <div class="flex justify-between items-center">
+                                    <span class="text-text-secondary">Package:</span>
+                                    <span class="font-semibold text-primary" id="summary-package">Premium Package</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-text-secondary">Attendees:</span>
+                                    <span class="font-semibold" id="summary-attendees">1</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-text-secondary">Subtotal:</span>
+                                    <span class="font-semibold" id="summary-subtotal">$499.00</span>
+                                </div>
+                                <div class="flex justify-between items-center text-success">
+                                    <span>Early Bird Discount (30%):</span>
+                                    <span class="font-semibold" id="summary-discount">-$149.70</span>
+                                </div>
+                                <div class="hidden" id="group-discount-row">
+                                    <div class="flex justify-between items-center text-success">
+                                        <span>Group Discount (15%):</span>
+                                        <span class="font-semibold" id="summary-group-discount">-$52.40</span>
+                                    </div>
+                                </div>
+                                <hr class="border-secondary-300" />
+                                <div class="flex justify-between items-center text-lg font-bold text-primary">
+                                    <span>Total:</span>
+                                    <span id="summary-total">$349.30</span>
+                                </div>
+                            </div>
+
+                            <div class="bg-surface p-4 rounded-lg mb-6">
+                                <div class="flex items-center text-success mb-2">
+                                    <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                    </svg>
+                                    <span class="font-semibold">Secure Payment</span>
+                                </div>
+                                <p class="text-sm text-text-secondary">Your payment information is encrypted and secure. We never store your credit card details.</p>
+                            </div>
+
+                            <div class="text-xs text-text-secondary">
+                                <p class="mb-2">By completing this purchase, you agree to our <a href="javascript:void(0)" class="text-accent hover:underline">Terms of Service</a> and <a href="javascript:void(0)" class="text-accent hover:underline">Privacy Policy</a>.</p>
+                                <p>Cancellation policy: Full refund available up to 30 days before the event.</p>
+                            </div>
+                        </div>
+
+                        <!-- Payment Form -->
+                        <div class="bg-white rounded-xl p-8 shadow-warm">
+                            <h3 class="font-playfair text-xl font-bold text-primary mb-6">Payment Information</h3>
+                            
+                            <form id="payment-form" class="space-y-6">
+                                <!-- Payment Method -->
+                                <div>
+                                    <label class="block text-sm font-medium text-text-primary mb-3">Payment Method</label>
+                                    <div class="grid grid-cols-2 gap-3">
+                                        <label class="flex items-center p-3 border border-secondary-300 rounded-lg cursor-pointer hover:border-accent transition-colors">
+                                            <input type="radio" name="payment-method" value="card" class="mr-3" checked />
+                                            <div class="flex items-center">
+                                                <svg class="w-6 h-6 mr-2" viewBox="0 0 24 24" fill="none">
+                                                    <rect x="2" y="6" width="20" height="12" rx="2" stroke="currentColor" stroke-width="2"/>
+                                                    <path d="M2 10h20" stroke="currentColor" stroke-width="2"/>
+                                                </svg>
+                                                <span class="text-sm font-medium">Credit Card</span>
+                                            </div>
+                                        </label>
+                                        <label class="flex items-center p-3 border border-secondary-300 rounded-lg cursor-pointer hover:border-accent transition-colors">
+                                            <input type="radio" name="payment-method" value="paypal" class="mr-3" />
+                                            <div class="flex items-center">
+                                                <svg class="w-6 h-6 mr-2 text-blue-600" viewBox="0 0 24 24" fill="currentColor">
+                                                    <path d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944 2.79A.859.859 0 0 1 5.79 2h8.263c3.401 0 6.146 2.745 6.146 6.146 0 3.4-2.745 6.145-6.146 6.145h-3.918l-.843 4.4a.859.859 0 0 1-.846.646z"/>
+                                                </svg>
+                                                <span class="text-sm font-medium">PayPal</span>
+                                            </div>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <!-- Credit Card Form -->
+                                <div id="card-form">
+                                    <div class="space-y-4">
+                                        <div>
+                                            <label for="card-number" class="block text-sm font-medium text-text-primary mb-2">Card Number *</label>
+                                            <input type="text" id="card-number" name="cardNumber" class="input-field" placeholder="4242 4242 4242 4242" maxlength="19" required />
+                                            <div class="error-message text-error text-sm mt-1 hidden"></div>
+                                        </div>
+                                        <div class="grid grid-cols-2 gap-4">
+                                            <div>
+                                                <label for="expiry" class="block text-sm font-medium text-text-primary mb-2">Expiry Date *</label>
+                                                <input type="text" id="expiry" name="expiry" class="input-field" placeholder="MM/YY" maxlength="5" required />
+                                                <div class="error-message text-error text-sm mt-1 hidden"></div>
+                                            </div>
+                                            <div>
+                                                <label for="cvv" class="block text-sm font-medium text-text-primary mb-2">CVV *</label>
+                                                <input type="text" id="cvv" name="cvv" class="input-field" placeholder="123" maxlength="4" required />
+                                                <div class="error-message text-error text-sm mt-1 hidden"></div>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <label for="card-name" class="block text-sm font-medium text-text-primary mb-2">Cardholder Name *</label>
+                                            <input type="text" id="card-name" name="cardName" class="input-field" placeholder="John Doe" required />
+                                            <div class="error-message text-error text-sm mt-1 hidden"></div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Billing Address -->
+                                <div>
+                                    <h4 class="font-semibold text-text-primary mb-4">Billing Address</h4>
+                                    <div class="space-y-4">
+                                        <div>
+                                            <label for="billing-address" class="block text-sm font-medium text-text-primary mb-2">Street Address *</label>
+                                            <input type="text" id="billing-address" name="billingAddress" class="input-field" placeholder="123 Main Street" required />
+                                        </div>
+                                        <div class="grid grid-cols-2 gap-4">
+                                            <div>
+                                                <label for="billing-city" class="block text-sm font-medium text-text-primary mb-2">City *</label>
+                                                <input type="text" id="billing-city" name="billingCity" class="input-field" placeholder="New York" required />
+                                            </div>
+                                            <div>
+                                                <label for="billing-state" class="block text-sm font-medium text-text-primary mb-2">State *</label>
+                                                <input type="text" id="billing-state" name="billingState" class="input-field" placeholder="NY" required />
+                                            </div>
+                                        </div>
+                                        <div class="grid grid-cols-2 gap-4">
+                                            <div>
+                                                <label for="billing-zip" class="block text-sm font-medium text-text-primary mb-2">ZIP Code *</label>
+                                                <input type="text" id="billing-zip" name="billingZip" class="input-field" placeholder="10001" required />
+                                            </div>
+                                            <div>
+                                                <label for="billing-country" class="block text-sm font-medium text-text-primary mb-2">Country *</label>
+                                                <select id="billing-country" name="billingCountry" class="input-field" required>
+                                                    <option value>Select Country</option>
+                                                    <option value="US" selected>United States</option>
+                                                    <option value="CA">Canada</option>
+                                                    <option value="UK">United Kingdom</option>
+                                                    <option value="AU">Australia</option>
+                                                    <option value="DE">Germany</option>
+                                                    <option value="FR">France</option>
+                                                    <option value="IT">Italy</option>
+                                                    <option value="ES">Spain</option>
+                                                    <option value="JP">Japan</option>
+                                                    <option value="OTHER">Other</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </form>
+
+                            <div class="flex justify-between mt-8">
+                                <button id="back-to-details" class="btn-secondary px-6 py-3">
+                                    ← Back to Details
+                                </button>
+                                <button id="complete-registration" class="btn-primary px-8 py-4 text-lg">
+                                    Complete Registration
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Success Message -->
+            <div id="success-message" class="registration-step hidden text-center">
+                <div class="max-w-2xl mx-auto">
+                    <div class="bg-white rounded-2xl p-12 shadow-warm-xl">
+                        <div class="w-20 h-20 bg-success rounded-full flex items-center justify-center mx-auto mb-6">
+                            <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <h2 class="font-playfair text-3xl font-bold text-primary mb-4">Registration Complete!</h2>
+                        <p class="text-xl text-text-secondary mb-8">Welcome to Whisk & Wonders! Your registration has been confirmed.</p>
+                        
+                        <div class="bg-surface p-6 rounded-xl mb-8">
+                            <h3 class="font-semibold text-primary mb-4">What's Next?</h3>
+                            <ul class="text-left space-y-2 text-text-secondary">
+                                <li class="flex items-center">
+                                    <svg class="w-5 h-5 text-success mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    Check your email for confirmation and event details
+                                </li>
+                                <li class="flex items-center">
+                                    <svg class="w-5 h-5 text-success mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    Download the event app for schedule updates
+                                </li>
+                                <li class="flex items-center">
+                                    <svg class="w-5 h-5 text-success mr-3" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                    Join our community forum to connect with other attendees
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                            <a href="schedule.html" class="btn-primary">View Event Schedule</a>
+                            <a href="homepage.html" class="btn-secondary">Return to Homepage</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <svg class="h-8 w-8 text-accent mr-2" viewBox="0 0 40 40" fill="currentColor">
+                            <path d="M20 2C15.5 2 12 5.5 12 10c0 2.5 1 4.8 2.6 6.5L20 38l5.4-21.5C27 14.8 28 12.5 28 10c0-4.5-3.5-8-8-8zm0 11c-1.7 0-3-1.3-3-3s1.3-3 3-3 3 1.3 3 3-1.3 3-3 3z"/>
+                            <circle cx="20" cy="10" r="2" fill="white"/>
+                        </svg>
+                        <span class="font-playfair text-lg font-bold">Whisk & Wonders</span>
+                    </div>
+                    <p class="text-secondary-200 text-sm">Where artistry meets opportunity in the world of pastry excellence.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="event_details.html" class="text-secondary-200 hover:text-white transition-colors">Event Details</a></li>
+                        <li><a href="schedule.html" class="text-secondary-200 hover:text-white transition-colors">Schedule</a></li>
+                        <li><a href="gallery.html" class="text-secondary-200 hover:text-white transition-colors">Gallery</a></li>
+                        <li><a href="testimonials.html" class="text-secondary-200 hover:text-white transition-colors">Testimonials</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-sm text-secondary-200">
+                        <li>📧 info@whiskandwonders.com</li>
+                        <li>📞 +1 (555) 123-4567</li>
+                        <li>📍 Convention Center, NYC</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-secondary-200 hover:text-white transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-secondary-200 hover:text-white transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-secondary-200 hover:text-white transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.347-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001 12.017.001z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-primary-800 mt-8 pt-8 text-center text-sm text-secondary-200">
+                <p>&copy; 2025 Whisk & Wonders. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Registration state
+        let registrationData = {
+            package: null,
+            isGroup: false,
+            personalDetails: {},
+            paymentDetails: {}
+        };
+
+        // Load saved data from localStorage
+        function loadSavedData() {
+            const saved = localStorage.getItem('whisk-registration');
+            if (saved) {
+                registrationData = { ...registrationData, ...JSON.parse(saved) };
+            }
+        }
+
+        // Save data to localStorage
+        function saveData() {
+            localStorage.setItem('whisk-registration', JSON.stringify(registrationData));
+        }
+
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Package selection
+        document.querySelectorAll('[data-package]').forEach(card => {
+            card.addEventListener('click', function() {
+                // Remove selection from all cards
+                document.querySelectorAll('[data-package]').forEach(c => {
+                    c.classList.remove('border-accent', 'bg-accent-50');
+                    c.querySelector('.package-radio').classList.remove('bg-accent', 'border-accent');
+                    c.querySelector('.package-radio').classList.add('border-secondary-400');
+                });
+
+                // Add selection to clicked card
+                this.classList.add('border-accent', 'bg-accent-50');
+                this.querySelector('.package-radio').classList.add('bg-accent', 'border-accent');
+                this.querySelector('.package-radio').classList.remove('border-secondary-400');
+
+                // Update registration data
+                registrationData.package = this.dataset.package;
+                saveData();
+
+                // Enable continue button
+                document.getElementById('continue-to-details').disabled = false;
+                document.getElementById('continue-to-details').classList.remove('disabled:opacity-50', 'disabled:cursor-not-allowed');
+
+                updateOrderSummary();
+            });
+        });
+
+        // Group registration toggle
+        document.getElementById('group-registration').addEventListener('change', function() {
+            registrationData.isGroup = this.checked;
+            saveData();
+            updateOrderSummary();
+
+            // Toggle switch animation
+            const toggle = this.nextElementSibling.querySelector('div:last-child');
+            if (this.checked) {
+                toggle.style.transform = 'translateX(1rem)';
+                toggle.parentElement.classList.add('bg-accent');
+                toggle.parentElement.classList.remove('bg-secondary-300');
+            } else {
+                toggle.style.transform = 'translateX(0)';
+                toggle.parentElement.classList.remove('bg-accent');
+                toggle.parentElement.classList.add('bg-secondary-300');
+            }
+        });
+
+        // Step navigation
+        document.getElementById('continue-to-details').addEventListener('click', function() {
+            if (registrationData.package) {
+                showStep(2);
+            }
+        });
+
+        document.getElementById('back-to-packages').addEventListener('click', function() {
+            showStep(1);
+        });
+
+        document.getElementById('continue-to-payment').addEventListener('click', function() {
+            if (validatePersonalDetails()) {
+                showStep(3);
+            }
+        });
+
+        document.getElementById('back-to-details').addEventListener('click', function() {
+            showStep(2);
+        });
+
+        document.getElementById('complete-registration').addEventListener('click', function() {
+            if (validatePaymentDetails()) {
+                processPayment();
+            }
+        });
+
+        // Show specific step
+        function showStep(stepNumber) {
+            // Hide all steps
+            document.querySelectorAll('.registration-step').forEach(step => {
+                step.classList.add('hidden');
+            });
+
+            // Show current step
+            document.getElementById(`step-${stepNumber}`).classList.remove('hidden');
+
+            // Update progress indicator
+            updateProgressIndicator(stepNumber);
+
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Update progress indicator
+        function updateProgressIndicator(currentStep) {
+            for (let i = 1; i <= 3; i++) {
+                const indicator = document.getElementById(`step-${i}-indicator`);
+                const label = document.getElementById(`step-${i}-label`);
+                const progress = document.getElementById(`progress-${i}`);
+
+                if (i < currentStep) {
+                    // Completed step
+                    indicator.classList.remove('bg-secondary-300', 'text-text-secondary');
+                    indicator.classList.add('bg-success', 'text-white');
+                    label.classList.remove('text-text-secondary');
+                    label.classList.add('text-success');
+                    if (progress) progress.classList.add('bg-success');
+                } else if (i === currentStep) {
+                    // Current step
+                    indicator.classList.remove('bg-secondary-300', 'text-text-secondary', 'bg-success');
+                    indicator.classList.add('bg-accent', 'text-white');
+                    label.classList.remove('text-text-secondary', 'text-success');
+                    label.classList.add('text-primary');
+                } else {
+                    // Future step
+                    indicator.classList.remove('bg-accent', 'text-white', 'bg-success');
+                    indicator.classList.add('bg-secondary-300', 'text-text-secondary');
+                    label.classList.remove('text-primary', 'text-success');
+                    label.classList.add('text-text-secondary');
+                    if (progress) progress.classList.remove('bg-success');
+                }
+            }
+        }
+
+        // Update order summary
+        function updateOrderSummary() {
+            if (!registrationData.package) return;
+
+            const packages = {
+                standard: { name: 'Standard Package', price: 299, originalPrice: 399 },
+                premium: { name: 'Premium Package', price: 499, originalPrice: 699 },
+                vip: { name: 'VIP Package', price: 799, originalPrice: 1099 }
+            };
+
+            const selectedPackage = packages[registrationData.package];
+            const attendees = registrationData.isGroup ? 5 : 1;
+            const subtotal = selectedPackage.price * attendees;
+            const earlyBirdDiscount = subtotal * 0.3;
+            const groupDiscount = registrationData.isGroup ? (subtotal - earlyBirdDiscount) * 0.15 : 0;
+            const total = subtotal - earlyBirdDiscount - groupDiscount;
+
+            document.getElementById('summary-package').textContent = selectedPackage.name;
+            document.getElementById('summary-attendees').textContent = attendees;
+            document.getElementById('summary-subtotal').textContent = `$${subtotal.toFixed(2)}`;
+            document.getElementById('summary-discount').textContent = `-$${earlyBirdDiscount.toFixed(2)}`;
+            document.getElementById('summary-total').textContent = `$${total.toFixed(2)}`;
+
+            if (registrationData.isGroup) {
+                document.getElementById('group-discount-row').classList.remove('hidden');
+                document.getElementById('summary-group-discount').textContent = `-$${groupDiscount.toFixed(2)}`;
+            } else {
+                document.getElementById('group-discount-row').classList.add('hidden');
+            }
+        }
+
+        // Form validation
+        function validatePersonalDetails() {
+            const form = document.getElementById('personal-details-form');
+            const formData = new FormData(form);
+            let isValid = true;
+
+            // Clear previous errors
+            document.querySelectorAll('.error-message').forEach(error => {
+                error.classList.add('hidden');
+                error.textContent = '';
+            });
+
+            // Required fields validation
+            const requiredFields = ['firstName', 'lastName', 'email', 'profession'];
+            requiredFields.forEach(field => {
+                const input = form.querySelector(`[name="${field}"]`);
+                const value = formData.get(field);
+                
+                if (!value || value.trim() === '') {
+                    showFieldError(input, 'This field is required');
+                    isValid = false;
+                }
+            });
+
+            // Email validation
+            const email = formData.get('email');
+            if (email && !isValidEmail(email)) {
+                showFieldError(form.querySelector('[name="email"]'), 'Please enter a valid email address');
+                isValid = false;
+            }
+
+            if (isValid) {
+                // Save personal details
+                registrationData.personalDetails = Object.fromEntries(formData);
+                saveData();
+            }
+
+            return isValid;
+        }
+
+        function validatePaymentDetails() {
+            const form = document.getElementById('payment-form');
+            const formData = new FormData(form);
+            let isValid = true;
+
+            // Clear previous errors
+            document.querySelectorAll('.error-message').forEach(error => {
+                error.classList.add('hidden');
+                error.textContent = '';
+            });
+
+            // Card number validation
+            const cardNumber = formData.get('cardNumber');
+            if (!cardNumber || !isValidCardNumber(cardNumber)) {
+                showFieldError(form.querySelector('[name="cardNumber"]'), 'Please enter a valid card number');
+                isValid = false;
+            }
+
+            // Expiry validation
+            const expiry = formData.get('expiry');
+            if (!expiry || !isValidExpiry(expiry)) {
+                showFieldError(form.querySelector('[name="expiry"]'), 'Please enter a valid expiry date (MM/YY)');
+                isValid = false;
+            }
+
+            // CVV validation
+            const cvv = formData.get('cvv');
+            if (!cvv || cvv.length < 3) {
+                showFieldError(form.querySelector('[name="cvv"]'), 'Please enter a valid CVV');
+                isValid = false;
+            }
+
+            // Required fields
+            const requiredFields = ['cardName', 'billingAddress', 'billingCity', 'billingState', 'billingZip', 'billingCountry'];
+            requiredFields.forEach(field => {
+                const value = formData.get(field);
+                if (!value || value.trim() === '') {
+                    showFieldError(form.querySelector(`[name="${field}"]`), 'This field is required');
+                    isValid = false;
+                }
+            });
+
+            if (isValid) {
+                registrationData.paymentDetails = Object.fromEntries(formData);
+                saveData();
+            }
+
+            return isValid;
+        }
+
+        function showFieldError(input, message) {
+            const errorElement = input.parentElement.querySelector('.error-message');
+            if (errorElement) {
+                errorElement.textContent = message;
+                errorElement.classList.remove('hidden');
+            }
+            input.classList.add('border-error');
+        }
+
+        function isValidEmail(email) {
+            return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+        }
+
+        function isValidCardNumber(cardNumber) {
+            const cleaned = cardNumber.replace(/\s/g, '');
+            return /^\d{13,19}$/.test(cleaned);
+        }
+
+        function isValidExpiry(expiry) {
+            const match = expiry.match(/^(\d{2})\/(\d{2})$/);
+            if (!match) return false;
+            
+            const month = parseInt(match[1]);
+            const year = parseInt(match[2]) + 2000;
+            const now = new Date();
+            const expiryDate = new Date(year, month - 1);
+            
+            return month >= 1 && month <= 12 && expiryDate > now;
+        }
+
+        // Process payment
+        function processPayment() {
+            // Show loading state
+            const button = document.getElementById('complete-registration');
+            const originalText = button.textContent;
+            button.textContent = 'Processing...';
+            button.disabled = true;
+
+            // Simulate payment processing
+            setTimeout(() => {
+                // Clear saved data
+                localStorage.removeItem('whisk-registration');
+                
+                // Show success message
+                document.getElementById('step-3').classList.add('hidden');
+                document.getElementById('success-message').classList.remove('hidden');
+                
+                // Reset button
+                button.textContent = originalText;
+                button.disabled = false;
+            }, 2000);
+        }
+
+        // Card number formatting
+        document.getElementById('card-number').addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\s/g, '');
+            let formattedValue = value.replace(/(.{4})/g, '$1 ').trim();
+            if (formattedValue.length > 19) {
+                formattedValue = formattedValue.substring(0, 19);
+            }
+            e.target.value = formattedValue;
+        });
+
+        // Expiry formatting
+        document.getElementById('expiry').addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\D/g, '');
+            if (value.length >= 2) {
+                value = value.substring(0, 2) + '/' + value.substring(2, 4);
+            }
+            e.target.value = value;
+        });
+
+        // CVV formatting
+        document.getElementById('cvv').addEventListener('input', function(e) {
+            e.target.value = e.target.value.replace(/\D/g, '');
+        });
+
+        // Initialize
+        loadSavedData();
+        updateProgressIndicator(1);
+        
+        // Restore package selection if saved
+        if (registrationData.package) {
+            const packageCard = document.querySelector(`[data-package="${registrationData.package}"]`);
+            if (packageCard) {
+                packageCard.click();
+            }
+        }
+
+        // Restore group selection if saved
+        if (registrationData.isGroup) {
+            document.getElementById('group-registration').checked = true;
+            document.getElementById('group-registration').dispatchEvent(new Event('change'));
+        }
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
